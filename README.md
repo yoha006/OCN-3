@@ -36,7 +36,15 @@ The system is *instrumented* with:
    - Use the forward/reverse buttons in the lower left to step through iterations.  
    - Note changes in received power and BER display (eye diagram, Q factor, BER) with fiber length.
 ---
+## TABULATION
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-26 at 9 23 00 PM" src="https://github.com/user-attachments/assets/0b8619f9-f88d-4705-b6a8-9d8ad2145d24" />
+
+
+## MODEL GRAPH
+<img width="1445" height="1600" alt="image" src="https://github.com/user-attachments/assets/b1dadf85-ca65-40cf-9462-ea1df881592f" />
+
 ## Result
+OptiPerformer software was downloaded, installed and  a sample file is runned.
 
 ---
 
